@@ -166,7 +166,7 @@ This dataset accompanies a research paper currently under peer review. Please ch
 In the meantime, if you use this dataset, please reference this repository:
 ```
 [Dataset] Consumer GNSS Spoofing Detection Benchmark. 
-Available at: https://github.com/[username]/gnss-spoofing-benchmark
+Available at: https://github.com/S7AM1NA/real-world-consumer-smart-devices-GNSS-spoofing-dataset
 ```
 
 ---
